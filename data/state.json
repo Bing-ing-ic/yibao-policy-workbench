@@ -3,26 +3,26 @@
     "schemaVersion": "1.0",
     "sourceTable": "h6rLvnHD0OZ9wyiNwJVAAE",
     "sourceName": "工作台状态与知识库",
-    "generatedAt": "2026-11-30T08:55:20+08:00",
+    "generatedAt": "2026-12-01T08:53:36+08:00",
     "rowCount": 3,
-    "sha256": "00efe476eb4856a21fb437113a751bb90c67f7b034c813c4641d5c6975a606c6",
+    "sha256": "8c74714e5c960e090e01968043b97d881c88c17ae604a9aa4bf7660d612e1893",
     "pageSizeDefault": 200
   },
   "rows": [
     {
       "_id": "freshness",
       "状态键": "freshness",
-      "内容": "{\"lastCheckedAt\": \"2026-11-30T08:55:20+08:00\", \"nextCheckAt\": \"2026-12-01T08:30:00+08:00\", \"source\": \"registry.jsonl 每日08:30自动化\", \"note\": \"准实时同步，非实时推送\"}"
+      "内容": "{\"lastCheckedAt\": \"2026-12-01T08:53:36+08:00\", \"nextCheckAt\": \"2026-12-02T08:30:00+08:00\", \"source\": \"registry.jsonl 每日08:30自动化\", \"note\": \"准实时同步，非实时推送\"}"
     },
     {
       "_id": "counts",
       "状态键": "counts",
-      "内容": "{\"policies\": 679, \"kb\": 679, \"byLevel\": {\"玉溪市\": 64, \"云南省\": 549, \"国家\": 66}, \"byImpact\": {\"高\": 170, \"中\": 268, \"低\": 241}}"
+      "内容": "{\"policies\": 681, \"kb\": 681, \"byLevel\": {\"玉溪市\": 65, \"云南省\": 550, \"国家\": 66}, \"byImpact\": {\"高\": 171, \"中\": 269, \"低\": 241}}"
     },
     {
       "_id": "syncMeta",
       "状态键": "syncMeta",
-      "内容": "{\"generatedAt\": \"2026-11-30T08:55:20+08:00\", \"sourceRevision\": \"b18669b49a79\", \"sha256\": \"b18669b49a79f1468dcbaa77d674c37c1962489b95ab1db5f07ddfa3fd637973\", \"enrichSha\": \"ac3f231581edde2bfc9bd0e81a9f4e2d91eda169a6a4fc0492c47d5da4affcd7\", \"note\": \"由 build_pages_data.py 生成，请勿手工编辑\"}"
+      "内容": "{\"generatedAt\": \"2026-12-01T08:53:36+08:00\", \"sourceRevision\": \"f1488efbe6c6\", \"sha256\": \"f1488efbe6c6858055b1ca753b44eba5f87d096284ea399971a57553102f7aab\", \"enrichSha\": \"c5377af8fb62b3b1428b70a68cadb625289dab1592d01bb80e208e6d51546aee\", \"note\": \"由 build_pages_data.py 生成，请勿手工编辑\"}"
     }
   ]
 }
