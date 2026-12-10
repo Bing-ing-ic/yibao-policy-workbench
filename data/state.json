@@ -3,16 +3,16 @@
     "schemaVersion": "1.0",
     "sourceTable": "h6rLvnHD0OZ9wyiNwJVAAE",
     "sourceName": "工作台状态与知识库",
-    "generatedAt": "2026-12-09T08:55:57+08:00",
+    "generatedAt": "2026-12-10T08:48:33+08:00",
     "rowCount": 3,
-    "sha256": "29f6998c3b47df561d71526d7998139745595956b738cc7eebc61a48504911f5",
+    "sha256": "8803c4abc80657a498b5687836ccdfd8ef40b4a1fdfe9fc791a454cb2054e232",
     "pageSizeDefault": 200
   },
   "rows": [
     {
       "_id": "freshness",
       "状态键": "freshness",
-      "内容": "{\"lastCheckedAt\": \"2026-12-09T08:55:57+08:00\", \"nextCheckAt\": \"2026-12-10T08:30:00+08:00\", \"source\": \"registry.jsonl 每日08:30自动化\", \"note\": \"准实时同步，非实时推送\"}"
+      "内容": "{\"lastCheckedAt\": \"2026-12-10T08:48:33+08:00\", \"nextCheckAt\": \"2026-12-11T08:30:00+08:00\", \"source\": \"registry.jsonl 每日08:30自动化\", \"note\": \"准实时同步，非实时推送\"}"
     },
     {
       "_id": "counts",
@@ -22,7 +22,7 @@
     {
       "_id": "syncMeta",
       "状态键": "syncMeta",
-      "内容": "{\"generatedAt\": \"2026-12-09T08:55:57+08:00\", \"sourceRevision\": \"872b5759503b\", \"sha256\": \"872b5759503b5b6a8ecf744b63b116c5ac4e891b50937a0c3fb519dfb318e676\", \"enrichSha\": \"bf08b43978db6d8b4b7c3f6cc9b575b7bf3462f6da3b6a72aba403e13821a818\", \"note\": \"由 build_pages_data.py 生成，请勿手工编辑\"}"
+      "内容": "{\"generatedAt\": \"2026-12-10T08:48:33+08:00\", \"sourceRevision\": \"872b5759503b\", \"sha256\": \"872b5759503b5b6a8ecf744b63b116c5ac4e891b50937a0c3fb519dfb318e676\", \"enrichSha\": \"bf08b43978db6d8b4b7c3f6cc9b575b7bf3462f6da3b6a72aba403e13821a818\", \"note\": \"由 build_pages_data.py 生成，请勿手工编辑\"}"
     }
   ]
 }
